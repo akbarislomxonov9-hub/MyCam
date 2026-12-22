@@ -1,0 +1,6 @@
+{
+  "name": "LenzLink",
+  "description": "Wireless phone-to-PC camera bridge with QR, join code approval, Bluetooth pairing, email invites, live filters, and UZ/EN/RU support.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
